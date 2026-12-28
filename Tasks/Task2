@@ -1,0 +1,26 @@
+Configure the Security Group
+Goal
+Allow remote administration and public access to the website.
+
+
+
+Steps
+During instance launch, or by editing the attached security group afterward, add these inbound rules:
+
+SSH access
+
+Type: SSH
+
+Port: 22
+
+Source: My IP
+
+Website access
+
+Type: HTTP
+
+Port: 80
+
+Source: Anywhere-IPv4 (0.0.0.0/0)
+
+Save the inbound rules. Keep the default outbound rules allowing all traffic.
