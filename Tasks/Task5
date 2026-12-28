@@ -1,0 +1,20 @@
+Clone the Mini Finance Website
+Goal
+Download the website source code to the instance.
+
+
+
+Steps
+Navigate to your home directory.
+
+Clone the supplied Mini Finance repository.
+
+Open the cloned folder and inspect its files.
+
+
+
+Commands
+cd ~
+git clone https://github.com/pravinmishraaws/mini_finance.git
+cd mini_finance
+ls -la
