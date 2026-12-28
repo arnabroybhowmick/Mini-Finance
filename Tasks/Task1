@@ -1,0 +1,33 @@
+Launch an Ubuntu EC2 Instance
+Goal
+Launch the virtual machine that will host the Mini Finance website.
+
+
+
+Steps
+Sign in to the AWS Management Console and open EC2.
+
+Select Instances → Launch instances.
+
+Enter the name Mini-Finance-Web-EC2.
+
+Select an Ubuntu Server AMI.
+
+Choose a small instance type appropriate for your account.
+
+Select an existing key pair or create a new one. If you create one, download and store the private key securely.
+
+Under Network settings → Edit:
+
+Select the appropriate VPC.
+
+Select a public subnet with an Internet Gateway route.
+
+Enable Auto-assign Public IP.
+
+Configure the security group as described in Task 2, then launch the instance.
+
+Wait until the instance is Running and its status checks pass.
+
+Confirm that it has a Public IPv4 address.
+
