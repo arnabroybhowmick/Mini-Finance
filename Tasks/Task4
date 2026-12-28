@@ -1,0 +1,28 @@
+Install Nginx and Git
+Goal
+Install the web server and the tool needed to download the website repository.
+
+
+
+Steps
+Update the package list.
+
+Install Nginx and Git.
+
+Start Nginx and enable it to start after reboot.
+
+Verify that Nginx is running and responding locally.
+
+
+
+Commands
+sudo apt update
+sudo apt install -y nginx git
+sudo systemctl enable --now nginx
+ 
+sudo systemctl status nginx --no-pager
+systemctl is-active nginx
+systemctl is-enabled nginx
+nginx -v
+git --version
+curl -I http://localhost
