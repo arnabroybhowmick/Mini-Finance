@@ -1,0 +1,30 @@
+Copy the Website Files to the Nginx Web Root
+Goal
+Place the Mini Finance files in the directory served by Nginx.
+
+
+
+Steps
+Confirm that you are in ~/mini_finance.
+
+Remove the default files from /var/www/html.
+
+Copy the Mini Finance files into that directory.
+
+Set file ownership and permissions.
+
+Verify that the copied website files are present.
+
+
+
+Commands
+cd ~/mini_finance
+ls -la
+ 
+sudo rm -rf /var/www/html/*
+sudo cp -r ./* /var/www/html/
+ 
+sudo chown -R www-data:www-data /var/www/html
+sudo chmod -R 755 /var/www/html
+ 
+ls -la /var/www/html/
