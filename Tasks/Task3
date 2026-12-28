@@ -1,0 +1,24 @@
+Connect to the EC2 Instance Using SSH
+Goal
+Open a remote shell session on the Ubuntu instance.
+
+
+
+Steps
+Select your instance in the EC2 console.
+
+Choose Connect → SSH client.
+
+Follow the instructions shown for your SSH client.
+
+Use the downloaded private key and the instance’s public IP to connect.
+
+Confirm that you are logged in as the Ubuntu user.
+
+
+
+Commands
+Use the instance-specific command provided by the EC2 console. A typical command is:
+
+ssh -i "your-key.pem" ubuntu@<EC2_PUBLIC_IP>
+Replace your-key.pem with your private key’s filename or path, and <EC2_PUBLIC_IP> with your instance’s public IPv4 address.
